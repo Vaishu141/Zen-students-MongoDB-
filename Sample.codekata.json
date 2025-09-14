@@ -1,0 +1,21 @@
+[{
+  "_id": {
+    "$oid": "68c551c48fa0601b184e4765"
+  },
+  "user_id": 1,
+  "problems_solved": 120
+},
+{
+  "_id": {
+    "$oid": "68c551c48fa0601b184e4766"
+  },
+  "user_id": 2,
+  "problems_solved": 80
+},
+{
+  "_id": {
+    "$oid": "68c551c48fa0601b184e4767"
+  },
+  "user_id": 3,
+  "problems_solved": 150
+}]

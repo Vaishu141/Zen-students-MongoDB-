@@ -1,0 +1,33 @@
+[{
+  "_id": 1,
+  "company": "Google",
+  "drive_date": {
+    "$date": "2020-10-16T00:00:00.000Z"
+  },
+  "students": [
+    1,
+    2
+  ]
+},
+{
+  "_id": 2,
+  "company": "Amazon",
+  "drive_date": {
+    "$date": "2020-10-25T00:00:00.000Z"
+  },
+  "students": [
+    2,
+    3
+  ]
+},
+{
+  "_id": 3,
+  "company": "Microsoft",
+  "drive_date": {
+    "$date": "2020-11-02T00:00:00.000Z"
+  },
+  "students": [
+    1,
+    3
+  ]
+}]

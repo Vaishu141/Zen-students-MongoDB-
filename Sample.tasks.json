@@ -1,0 +1,33 @@
+[{
+  "_id": {
+    "$oid": "68c568646871a9c27511d507"
+  },
+  "user_id": 1,
+  "topic_id": 1,
+  "submitted": true,
+  "date": {
+    "$date": "2020-10-11T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c568646871a9c27511d508"
+  },
+  "user_id": 2,
+  "topic_id": 2,
+  "submitted": false,
+  "date": {
+    "$date": "2020-10-21T00:00:00.000Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "68c568646871a9c27511d509"
+  },
+  "user_id": 3,
+  "topic_id": 2,
+  "submitted": true,
+  "date": {
+    "$date": "2020-10-22T00:00:00.000Z"
+  }
+}]
